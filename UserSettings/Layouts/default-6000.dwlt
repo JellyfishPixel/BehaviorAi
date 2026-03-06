@@ -348,8 +348,8 @@ MonoBehaviour:
     y: 0
     width: 320
     height: 915
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 17}
   m_Panes:
   - {fileID: 17}
@@ -376,8 +376,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "BehaviourTreeEditor\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1065
-    y: 369
+    x: 0
+    y: 26
     width: 800
     height: 600
   m_SerializedDataModeController:
@@ -465,8 +465,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1588
-    y: 88
+    x: 1583
+    y: 24
     width: 319
     height: 889
   m_SerializedDataModeController:
@@ -514,8 +514,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Hierarchy\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 6
-    y: 88
+    x: 0
+    y: 24
     width: 229
     height: 545
   m_SerializedDataModeController:
@@ -532,8 +532,8 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 9a0a0100
-      m_LastClickedID: 68250
+      m_SelectedIDs: 
+      m_LastClickedID: 0
       m_ExpandedIDs: 7e13fffff427ffff
       m_RenameOverlay:
         m_UserAcceptedRename: 0
@@ -580,8 +580,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 236
-    y: 88
+    x: 231
+    y: 24
     width: 1350
     height: 545
   m_SerializedDataModeController:
@@ -1068,9 +1068,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 8.510219, y: 2.409054, z: -8.04326}
+    m_Target: {x: -0.4291811, y: -8.372044, z: 16.129635}
     speed: 2
-    m_Value: {x: 8.510216, y: 2.4090524, z: -8.043256}
+    m_Value: {x: 8.510219, y: 2.409054, z: -8.04326}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1116,11 +1116,11 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.14395875, y: 0.44834045, z: -0.073415235, w: -0.87913877}
+    m_Target: {x: -0.3913853, y: 0.24816586, z: -0.11046983, w: -0.87923205}
     speed: 2
-    m_Value: {x: -0.14263932, y: 0.4484483, z: -0.07274235, w: -0.87935024}
+    m_Value: {x: -0.14395875, y: 0.44834045, z: -0.073415235, w: -0.8791388}
   m_Size:
-    m_Target: 10
+    m_Target: 20.2237
     speed: 2
     m_Value: 10
   m_Ortho:
@@ -1278,8 +1278,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 6
-    y: 659
+    x: 0
+    y: 595
     width: 1581
     height: 318
   m_SerializedDataModeController:
@@ -1323,7 +1323,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 560a0100
     m_LastClickedID: 68182
-    m_ExpandedIDs: 00000000ea0801004a0a0100540a010000ca9a3bffffff7f
+    m_ExpandedIDs: 000000006ac00000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1352,7 +1352,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 
+    m_ExpandedIDs: 000000006ac00000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
